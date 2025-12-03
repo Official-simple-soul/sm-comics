@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sm-comics",
+  "private_key_id": "2785b1ce1f334f6df22fc0cc95e769f069b435e7",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDHLGoheaAjGTHh\nNV5cNVkevtFlN99NyWWcK0j16xHiyj4FevDXVrO2BIU24FTEUFI2Yli++QKGe8gc\n/U2v9fU6HyuHBL7UQWEysWmxOB+4fyZUQNLrvGkIfzu9yDndD98vsByf+gELnaUK\nrxEW6jAScYmUN2+oZjj+ftjEfNiUp5S7Q+mzpBvsMzmm2DIYNtVVvxdaIM9xN6er\nQeRYLqFf6z1bahNLJoX1AoeZF8/YZuQv3KlQx7tmKON7iWWns0Sq+CfUSUIktNcQ\nWfV0kCvfopqWGNDJHfkAy3g6LPBE7USsdzsS1zrVLOkKNp04inEZiahaObaq5gGc\nyHi7hUp9AgMBAAECggEAEQOvy01HC0iHNMxo06qxAsndPG7R8iSuu/EMqglbPUr2\nkmRGt7aN4pIvSRlP1HdiFog/OY0vFIr1dNiEru/tc3ofL0kN/jbZlUmHlF6NgybF\ngPQKsJ2nQVURJuy4WLSW5c1/HIFwXmwooamD5be6xJCTZqh3ruSQoNj4LozVuZkS\notio8bpLW66iHdXpjEVWn98Mhdii4H7lSF+ggCe0uh52cGZwsVMVYP79/GsmO0Gd\nXcvm/Fe/cfYlRelVL+7Sd/OoKEg89zYuZKvewWC+ysv/+sX08fLssLGeVBkizTwS\nuCUOBOyqtMxmg/i7hMtjubrn8w1vYDUwOXHizHMHkQKBgQDsHM+kRuk9+s7WAmo2\nufu0VxYP1xtz49HEXkPux3wsvAocgiGoYCAK3IbB/m7sPbwKEI95EGPeOLAOf3CV\n2aXmGJlE2aPwF8BDFw6+keq/hLNtwUEaWVacMddZQJYe79rWxL9XxLWhuEeHcSNS\npr13YxCVFA/Xka6Y9DhRtQuTSQKBgQDX8xpzdCBxzP6FDAWSGORSZIfzdyuktXEl\nka1q7q20mMJaCTuQcovPY4yrLaQ31jXa51fC4qPYWAoMeKayWEh5uIYRvLyhNJ3O\nn/R5eYVWnD3EMlVb8rj/f31YZceczGauvEP8jBUKSaJyM9ksXa03qrE9/AvPP2sD\nqlGKq8MJlQKBgQCYkKlPAg72YJjDyj2tbRGKXvc/dwQjJyNFGpAUu0uucDasYx2y\neaJawlJFCc3M0rstWbQLSx7s2X5Rb+FkwoUjH+PxjBwVKJOwBjcdxpWD+RAjrEsP\n5ohDVyVKY6RdCylBu1HUOaQPgk6d4uorHtiwSw/M9HCkH1tNNAksKqr3GQKBgQDM\nlbuRdYrnRVY7pdABQSPOCv/hYB0wxdSTyxeIHubiGXbG5chQaLSbnaw+39acL4yF\n/nXeY+jlpUKf3g3PGGRRLMeXNj9eWgLHJjLugnoYO50oqqbDnYg2RgnyHTqnCd6d\n3C5srCmivW/w0b4Fkhnwiv2vw4FMrsArkMf/oAn+oQKBgQDkxzgG4MwrpCuTlkAx\ncAHG+oIWGq4mYitHFV1R5Kc6kMhHTj8u6RvaHFXOlpnfxIUzuQR3asiR8snfsHHx\n/Q8p+YVhqyUrwosZlNC0aWd7EkpMk8CsYaYFxUiDujl/cVx6vgMcsfvzVjmJID70\n4uU3C4712kAxkav8UnPkL0TqNA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "sm-comics@appspot.gserviceaccount.com",
+  "client_id": "110329713427677090575",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sm-comics%40appspot.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
